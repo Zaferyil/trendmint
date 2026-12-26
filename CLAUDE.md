@@ -18,7 +18,7 @@ Pinterest, TikTok ve YouTube gönderileri.
 
 Okumak, araştırmak ve taslak yazmak onay gerektirmez.
 
-# SeZa GmbH ofisi
+# SeZa Group ofisi
 
 Üç kat, CEO hepsinde Zafer. Yukarıdan aşağıya: AcademySeZa Kids,
 SeZaLab – Premium Print & Design, Portier Leitung. Onay kuralı üç katta da geçerlidir. Katların
