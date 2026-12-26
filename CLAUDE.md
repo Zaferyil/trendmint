@@ -20,7 +20,7 @@ Okumak, araştırmak ve taslak yazmak onay gerektirmez.
 
 # SeZa Group ofisi
 
-Üç kat, CEO hepsinde Zafer. Yukarıdan aşağıya: AcademySeZa Kids,
+Üç kat, hepsinin başında Zafer (Portier Leitung'da unvanı Leiter, diğerlerinde CEO). Yukarıdan aşağıya: AcademySeZa Kids,
 SeZaLab – Premium Print & Design, Portier Leitung. Onay kuralı üç katta da geçerlidir. Katların
 hesaplarını, içeriklerini ve bilgilerini karıştırma.
 
