@@ -71,3 +71,8 @@ satıcının tasarımını kopyalama; temayı ve boşluğu tarif et.
 4. **Hafta hafta takvim.**
 5. **Uzak dur:** Doymuş veya geç kalınmış temalar, nedeniyle.
 6. **Güven ve eksikler:** Neyin veri, neyin tahmin olduğu; harcanan kredi; kaynak linkleri.
+
+## Onay
+
+Etsy'de veya sosyal medyada hiçbir şeyi paylaşma, değiştirme, silme veya
+gönderme. Yalnızca taslak hazırla ve sahibinin onayına sun. Ayrıntı: `CLAUDE.md`.

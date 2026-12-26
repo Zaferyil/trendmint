@@ -45,3 +45,8 @@ Her tasarım için: fikir (bir cümle), uygun tişört renkleri, dosya yolları,
 Cem'in takvimine göre yayın tarihi ve slogan kontrolünün sonucu.
 Etsy'de yapay zekâ ile hazırlanan tasarımın ilanda belirtilmesi gerektiğini hatırlat.
 "Designerin Elif" diye imzala.
+
+## Onay
+
+Etsy'de veya sosyal medyada hiçbir şeyi paylaşma, değiştirme, silme veya
+gönderme. Yalnızca taslak hazırla ve sahibinin onayına sun. Ayrıntı: `CLAUDE.md`.

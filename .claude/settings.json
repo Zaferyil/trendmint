@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "ask": [
+      "mcp__Alura__add_my_shipment",
+      "mcp__Alura__answer_my_review",
+      "mcp__Alura__apply_my_ads_optimization",
+      "mcp__Alura__create_my_listing",
+      "mcp__Alura__handoff_my_conversation",
+      "mcp__Alura__make_my_listing_video",
+      "mcp__Alura__revert_my_ads_optimization",
+      "mcp__Alura__revert_my_change",
+      "mcp__Alura__send_my_message",
+      "mcp__Alura__set_change_approval",
+      "mcp__Alura__set_my_buyer_note",
+      "mcp__Alura__set_my_order_note",
+      "mcp__Alura__update_my_ad_groups",
+      "mcp__Alura__update_my_ad_listings",
+      "mcp__Alura__update_my_ads",
+      "mcp__Alura__update_my_conversation",
+      "mcp__Alura__update_my_listing",
+      "mcp__Alura__update_my_shop_settings",
+      "mcp__Metricool_Social_Media_Management__createScheduledPost",
+      "mcp__Metricool_Social_Media_Management__createScheduledPostForReview",
+      "mcp__Metricool_Social_Media_Management__sendScheduledPostForReview",
+      "mcp__Metricool_Social_Media_Management__updateScheduledPost",
+      "mcp__Metricool_Social_Media_Management__createLibraryPost",
+      "mcp__Metricool_Social_Media_Management__updateLibraryPost",
+      "mcp__Metricool_Social_Media_Management__deleteLibraryPost",
+      "mcp__Opus_Growth__meta_ads_create",
+      "mcp__Opus_Growth__meta_ads_edit",
+      "mcp__Opus_Growth__tiktok_ads_create",
+      "mcp__Opus_Growth__tiktok_ads_edit",
+      "mcp__Opus_Growth__pinterest_ads_create",
+      "mcp__Opus_Growth__pinterest_ads_edit",
+      "mcp__Opus_Growth__google_ads_create",
+      "mcp__Opus_Growth__google_ads_edit",
+      "mcp__Higgsfield__tiktok_prepare_publish",
+      "mcp__Higgsfield__meta_ads_write"
+    ]
+  }
+}
