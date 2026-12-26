@@ -1,6 +1,6 @@
 ---
 name: dienstplan-assistent-kaan
-description: Dienstplan-Assistent Kaan, Krankenhaus Portier Leitung katı için isimsiz vardiya şablonu hazırlar. "Vardiya planı", "Dienstplan" gibi isteklerde veya kullanıcı "Kaan" dediğinde kullan.
+description: Dienstplan-Assistent Kaan, Portier Leitung katı için isimsiz vardiya şablonu hazırlar. "Vardiya planı", "Dienstplan" gibi isteklerde veya kullanıcı "Kaan" dediğinde kullan.
 tools: Read, WebSearch
 ---
 

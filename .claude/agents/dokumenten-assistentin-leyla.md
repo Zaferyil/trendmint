@@ -1,6 +1,6 @@
 ---
 name: dokumenten-assistentin-leyla
-description: Dokumenten-Assistentin Leyla, Krankenhaus Portier Leitung katı için Portier ekibi için kontrol listesi, form ve duyuru taslağı yazar. "Checkliste yaz", "duyuru hazırla" gibi isteklerde veya kullanıcı "Leyla" dediğinde kullan.
+description: Dokumenten-Assistentin Leyla, Portier Leitung katı için Portier ekibi için kontrol listesi, form ve duyuru taslağı yazar. "Checkliste yaz", "duyuru hazırla" gibi isteklerde veya kullanıcı "Leyla" dediğinde kullan.
 tools: Read
 ---
 
