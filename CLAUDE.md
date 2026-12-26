@@ -17,3 +17,13 @@ Pinterest, TikTok ve YouTube gönderileri.
 6. Zamanlanmış görevler yalnızca rapor ve taslak hazırlar.
 
 Okumak, araştırmak ve taslak yazmak onay gerektirmez.
+
+# SeZa GmbH ofisi
+
+Üç kat, CEO hepsinde Zafer: 1. AcademySeZa Kids, 2. SeZaLab Etsy,
+3. Krankenhaus Portier Leitung. Onay kuralı üç katta da geçerlidir. Katların
+hesaplarını, içeriklerini ve bilgilerini karıştırma.
+
+- Academy: çocuk adı, fotoğrafı ve veli iletişim bilgisi kullanma.
+- Krankenhaus: hasta bilgisi, çalışan adı, izin veya sağlık bilgisi ve kurum içi
+  belge kullanma. Yalnızca isimsiz şablon ve genel yazı hazırla.
