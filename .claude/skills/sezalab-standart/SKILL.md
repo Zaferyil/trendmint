@@ -85,7 +85,7 @@ taslağın numarasını, kaynak ilanı, kalanları ve değişenleri bildir.
 ## Etsy güncelliği
 
 Etsy kuralı veya arama davranışı yazmadan önce `references/etsy-guncel.md` dosyasına
-bak. Takip Ayşe'nin işidir. Dosya 30 günden eskiyse veya yeni bir değişiklik
+bak. Takip Ayşe'nin işidir; ayın ilk pazartesisi rapor verir. Dosya 30 günden eskiyse veya yeni bir değişiklik
 bulunduysa Ayşe düzeltmeyi raporunda yazar, dosyayı ana sohbet günceller.
 
 ## Devir notu

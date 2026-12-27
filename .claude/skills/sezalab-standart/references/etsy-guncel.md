@@ -39,6 +39,7 @@ araması üzerinden alındı, sayfanın tamamı okunmadı.
 - **Baskılı ürün istisnası:** Özgün tasarımı üretim ortağı standart ürüne (tişört
   gibi) basıyorsa, sahibi izin vermiş mockup kullanılabilir. Mockup'ın kullanım izni
   ve üretim ortağının ilanda gösterilmesi gerekir. Gerçek numune fotoğrafı daha güvenli.
+  SeZaLab bu istisnaya göre çalışır: baskı POD ortağında, mockup'lar sahibinin.
 - Etsy denetimi 2027 başında sıkılaştırmayı planlıyor, öncesinde haber verecek.
 - Kaynak: Handbook 1522733284810; help 44297885802647; duyuru
   community.etsy.com/forum/announcements-290/topic/190573

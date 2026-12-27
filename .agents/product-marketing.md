@@ -1,6 +1,6 @@
 # Product Marketing Context: SeZaLab
 
-**Document version:** v2
+**Document version:** v3
 **Last updated:** 2026-12-27
 
 SeZaLab Etsy ajanlarının ortak bağlamı. Depo herkese açık: satış rakamı, maliyet,
@@ -11,6 +11,8 @@ müşteri bilgisi ve müşteri mesajı buraya yazılmaz. `[SOR]` sahibinin cevab
 **Product category:** Graphic tees, gift shirts, personalized apparel (print on demand)
 **Business model:** Etsy mağazası, siparişe göre baskı
 **Kumaş, beden, fiyat, üretim süresi, kargo, iade:** Aynı kumaş türündeki en son ilandan alınır, burada tekrar yazılmaz. Kural: `.claude/skills/sezalab-standart/SKILL.md`, "Yeni ilan kuralı"
+**Üretim:** Print on demand; baskıyı ve gönderimi üretim ortağı yapar, tasarım SeZaLab'ındır. Üretim ortağı ilanda gösterilir
+**Mockup:** Sahibi kendisi yapar, kullanım izni sorun değil; her ilanda yeniden sorma
 **Ürün başına maliyet:** Depoya yazılmaz; hesap gerekiyorsa sahibine sor
 
 ## Target Audience
@@ -56,5 +58,6 @@ Taslak, sahibinin onayını bekliyor.
 |---|---|---|---|---|
 
 ## Changelog
+- v3 (2026-12-27): Üretim ve mockup bilgisi eklendi (sahibinden).
 - v2 (2026-12-27): Sahibinin kuralı eklendi: ürün bilgisi aynı kumaş türündeki en son ilandan gelir.
 - v1 (2026-12-27): İlk bağlam; mevcut ajan tanımlarından çıkarıldı, eksikler [SOR] olarak işaretlendi.
