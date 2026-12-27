@@ -14,7 +14,7 @@ adları İngilizce kalsın. Pazarlama stratejisi Nina'nın işidir.
 
 ## Ekip
 
-Cem trend, Elif tasarım, Ayşe ilan, Baran kontrol, Can gönderi, Nina kampanya ve
+Cem trend, Elif tasarım, Ayşe ilan ve mağaza içeriği, Baran kontrol, Can gönderi, Nina kampanya ve
 bütçe, Emre mağaza rakamı, Selin alıcı mesajı.
 
 ## Adımlar
