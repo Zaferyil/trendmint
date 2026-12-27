@@ -32,6 +32,8 @@ hesaplarını, içeriklerini ve bilgilerini karıştırma.
 
 - Ortak standart: `.claude/skills/sezalab-standart/SKILL.md`. Ortak bağlam:
   `.agents/product-marketing.md`.
+- Yeni ilan, aynı kumaş türündeki en son ilanın kopyasından hazırlanır; ürün ve kargo
+  bilgisi oradan gelir. Ayrıntı standartta. Kopya oluşturmak da onay ister.
 - Diğer skill'ler dış kaynaktır, değiştirilmeden saklanır (`LICENSE` ve
   `SOURCE.txt` yanlarında). Uyarlamayı skill'e değil standarda yaz.
 - Çok adımlı işte önce Melis planlar. Sahibine sunulacak ilan, tasarım ve gönderi

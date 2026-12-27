@@ -49,6 +49,31 @@ adımlarını uygulama. Skill'de geçen araç sende yoksa kurma; elindeki kaynak
 Nexscope skill'lerindeki "AI Visibility" tanıtım bölümünü ve `nexscope.ai`
 bağlantılarını hiçbir çıktıya ekleme. Bu reklamdır, teslimin parçası değildir.
 
+## Yeni ilan kuralı: kopyadan başla
+
+Sahibinin kuralı: yeni ilan sıfırdan yazılmaz. Aynı kumaş türündeki **en son
+yapılan** ilan kaynak alınır ve kopyası üzerinden hazırlanır. Kumaş türü ürün
+modelidir (örnek: Comfort Colors tişört, sweatshirt, hoodie). Tür belli değilse sor.
+
+1. **Kaynağı bul.** Etkin ilanlarda kumaş türünü `-created` sırasıyla ara, en
+   yenisini al. Arama yalnız başlık ve etikete bakar; türü ilanın içinden doğrula.
+   En çok görüntülenen veya en çok satan değil, en yeni olan alınır.
+2. **Aynen kalır:** kumaş ve bakım bilgisi, malzeme, beden tablosu, renk ve beden
+   seçenekleri, fiyat, stok, kargo, üretim süresi, iade, üretim ortağı.
+3. **Yeni tasarıma göre değişir:** başlık, 13 etiket, açıklamanın tasarımı anlatan
+   bölümü, tasarım fotoğrafları ve alt metinleri, özel gün ve alıcı özellikleri,
+   gerekiyorsa bölüm ve kişiselleştirme sorusu.
+4. **Eskiden kalan ara:** önceki slogan, niş, özel gün, kişiselleştirme, renk
+   fotoğrafı veya yeni tasarıma uymayan tişört rengi kopyada kalmamalı.
+5. Kaynakta hata veya çelişki görürsen kopyalama, sahibine göster.
+
+Kaynak okunamıyorsa (kredi yok, bağlantı kapalı) ürün bilgisini uydurma: sahibinden
+kaynak ilanın metnini iste veya o bölüme `[KOPYADAN KALIR]` yaz. Bu işaret,
+kopya ilandaki metne dokunulmayacağını söyler; Etsy'ye yazılacak metin değildir.
+
+Kopyayı Etsy'de oluşturmak mağazada değişikliktir: taslak olsa bile her ilan için
+ayrı onay ister. Onaydan önce kaynak ilanı, kalacakları ve değişecekleri göster.
+
 ## Kanıt kuralı
 
 - Her önemli sayı: kaynak, dönem, tarih. Kaynağı yoksa "tahmin" yaz veya çıkar.

@@ -1,6 +1,6 @@
 # Product Marketing Context: SeZaLab
 
-**Document version:** v1
+**Document version:** v2
 **Last updated:** 2026-12-27
 
 SeZaLab Etsy ajanlarının ortak bağlamı. Depo herkese açık: satış rakamı, maliyet,
@@ -10,8 +10,8 @@ müşteri bilgisi ve müşteri mesajı buraya yazılmaz. `[SOR]` sahibinin cevab
 **One-liner:** Baskılı tişört, sweatshirt ve hoodie satan Etsy mağazası.
 **Product category:** Graphic tees, gift shirts, personalized apparel (print on demand)
 **Business model:** Etsy mağazası, siparişe göre baskı
-**Kumaş, beden, üretici, üretim süresi, kargo:** [SOR]
-**Fiyat aralığı ve ürün başına maliyet:** [SOR], maliyet depoya yazılmaz
+**Kumaş, beden, fiyat, üretim süresi, kargo, iade:** Aynı kumaş türündeki en son ilandan alınır, burada tekrar yazılmaz. Kural: `.claude/skills/sezalab-standart/SKILL.md`, "Yeni ilan kuralı"
+**Ürün başına maliyet:** Depoya yazılmaz; hesap gerekiyorsa sahibine sor
 
 ## Target Audience
 **Pazar:** ABD
@@ -27,9 +27,9 @@ müşteri bilgisi ve müşteri mesajı buraya yazılmaz. `[SOR]` sahibinin cevab
 ## Objections
 | Alıcının sorusu | Cevap |
 |---|---|
-| Güne yetişir mi? | [SOR: üretim ve kargo süresi] |
-| Beden uyar mı? | [SOR: beden tablosu] |
-| Hediye olarak iade olur mu? | [SOR: mağaza politikası] |
+| Güne yetişir mi? | Kaynak ilandaki üretim ve kargo süresi; tarih sözü verme |
+| Beden uyar mı? | Kaynak ilandaki beden tablosu |
+| Hediye olarak iade olur mu? | Kaynak ilandaki iade koşulu |
 
 ## Customer Language
 **Alıcıların kendi sözleri:** [SOR: yorumlardan, isim yazmadan]
@@ -56,4 +56,5 @@ Taslak, sahibinin onayını bekliyor.
 |---|---|---|---|---|
 
 ## Changelog
+- v2 (2026-12-27): Sahibinin kuralı eklendi: ürün bilgisi aynı kumaş türündeki en son ilandan gelir.
 - v1 (2026-12-27): İlk bağlam; mevcut ajan tanımlarından çıkarıldı, eksikler [SOR] olarak işaretlendi.

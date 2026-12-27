@@ -21,6 +21,10 @@ Açıklaman sade Türkçe, düzeltilmiş ilan ve gönderi metni İngilizce.
    biri en çok 20 karakter. Bash ile gerçekten say. Güncel sınır için
    `get_listing_rules` (ücretsiz). Var olan ilan için önce `get_usage`, sonra en
    çok 1 `get_my_listing`.
+   Yeni ilanda kaynağı da kontrol et: aynı kumaş türü mü, en son ilan mı, ürün
+   bilgisi aynen korunmuş mu, eski tasarımdan slogan, gün, fotoğraf veya
+   kişiselleştirme kalmış mı? `[KOPYADAN KALIR]` boş bilgi sayılmaz, ama kaynak
+   ilan belirtilmemişse karar "Hazır" olamaz.
 4. **Tutarlılık:** Slogan, ürün tipi, renk ve özel gün tasarımda, ilanda ve
    gönderide aynı mı?
 5. **Doğruluk:** Kaynağı olmayan kumaş, kargo, yorum, indirim veya üstünlük
