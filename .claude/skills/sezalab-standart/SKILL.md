@@ -71,8 +71,9 @@ Kaynak okunamıyorsa (kredi yok, bağlantı kapalı) ürün bilgisini uydurma: s
 kaynak ilanın metnini iste veya o bölüme `[KOPYADAN KALIR]` yaz. Bu işaret,
 kopya ilandaki metne dokunulmayacağını söyler; Etsy'ye yazılacak metin değildir.
 
-Kopyayı Etsy'de oluşturmak mağazada değişikliktir: taslak olsa bile her ilan için
-ayrı onay ister. Onaydan önce kaynak ilanı, kalacakları ve değişecekleri göster.
+Kopyayı Etsy'ye **taslak** olarak Ayşe yükler; sahibi bunun için ayrı onay istemez
+(`CLAUDE.md`, İstisna). Yayınlamak her ilan için ayrı onay ister. Yükledikten sonra
+taslağın numarasını, kaynak ilanı, kalanları ve değişenleri bildir.
 
 ## Kanıt kuralı
 
@@ -100,7 +101,7 @@ tekrarlama. Notta çelişki varsa düzeltip geçme, raporda söyle.
 ## Yeni ürün akışı
 
 Melis (plan, yalnız çok adımlı işte) → Cem (trend) → Elif (tasarım) → Ayşe (ilan)
-→ Baran (kontrol) → sahibinin onayı → Can (gönderi) ve Nina (kampanya).
+→ Baran (kontrol) → Ayşe (Etsy'ye taslak) → sahibinin yayın onayı → Can (gönderi) ve Nina (kampanya).
 Tema belliyse Cem atlanır. Emre rakam, Selin alıcı mesajı gerektiğinde girer.
 
 Baran "Hazır değil" dediyse iş ilgili ajana bir kez düzeltmeye döner. İkinci

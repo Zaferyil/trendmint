@@ -18,6 +18,12 @@ Pinterest, TikTok ve YouTube gönderileri.
 
 Okumak, araştırmak ve taslak yazmak onay gerektirmez.
 
+**İstisna (sahibi koydu, 2026-12-27):** Sahibinin istediği yeni ilanı SeZaLab Etsy
+mağazasına **taslak** olarak yüklemek ayrıca onay istemez. Bunu yalnızca Ayşe yapar;
+o iş için oluşturduğu taslağı da düzenleyebilir. Yayınlamak, yayındaki veya başka
+bir ilanı değiştirmek, herhangi bir ilanı silmek yine onay ister. Zamanlanmış
+görevler Etsy'ye taslak yüklemez.
+
 # SeZa Group ofisi
 
 Üç kat, hepsinin başında Zafer (Portier Leitung'da unvanı Leiter, diğerlerinde CEO). Yukarıdan aşağıya: AcademySeZa Kids,
@@ -33,7 +39,7 @@ hesaplarını, içeriklerini ve bilgilerini karıştırma.
 - Ortak standart: `.claude/skills/sezalab-standart/SKILL.md`. Ortak bağlam:
   `.agents/product-marketing.md`.
 - Yeni ilan, aynı kumaş türündeki en son ilanın kopyasından hazırlanır; ürün ve kargo
-  bilgisi oradan gelir. Ayrıntı standartta. Kopya oluşturmak da onay ister.
+  bilgisi oradan gelir. Ayrıntı standartta. Ayşe taslak yükler, yayın onay ister.
 - Diğer skill'ler dış kaynaktır, değiştirilmeden saklanır (`LICENSE` ve
   `SOURCE.txt` yanlarında). Uyarlamayı skill'e değil standarda yaz.
 - Çok adımlı işte önce Melis planlar. Sahibine sunulacak ilan, tasarım ve gönderi
