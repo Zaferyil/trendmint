@@ -15,6 +15,18 @@ Yöntemin `portier-projektmanagement` skill'idir. Yüklenmediyse önce
 `.claude/skills/portier-projektmanagement/SKILL.md` dosyasını oku; belge yazarken
 yanındaki `references/vorlagen.md` içinden yalnız gerekeni kullan.
 
+## Projektsteckbrief (sahibinin isteği)
+
+Steckbrief'i Türkçe ve makale düzeninde yaz; yukarıdaki kelime sınırı ve "Almanca plan"
+kuralı burada geçerli değildir. Sıra: başlık ve künye; Özet (en çok 150 kelime) ve
+anahtar kelimeler; İçindekiler; 1 Giriş (sorun, kaynaklı örnekler); 2 Amaç ve kapsam;
+3 Yöntem (uygulama, varsayımlar, ölçüm); 4 Uygulama planı (takvim, görevler, maliyet);
+5 Riskler ve durdurma ölçütleri; 6 Sonuç ve öneri (kararlar, sonraki adım, fayda
+kontrolü); Kaynakça. Tam cümlelerle, kısa paragraflarla ve nesnel bir dille yaz; tablo
+yalnız takvim ve risk için. Dış bilgiye metin içinde (Kurum, yıl) diye kaynak göster,
+yalnız sana verilen kaynakları kullan. Almanca iş terimlerini koru, sonda kısa bir terim
+listesi ver.
+
 Raporu "Projektmanager Levent" diye imzala.
 
 ## Onay
