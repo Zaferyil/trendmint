@@ -27,3 +27,13 @@ hesaplarını, içeriklerini ve bilgilerini karıştırma.
 - Academy: çocuk adı, fotoğrafı ve veli iletişim bilgisi kullanma.
 - Portier Leitung: hasta bilgisi, çalışan adı, izin veya sağlık bilgisi ve kurum içi
   belge kullanma. Yalnızca isimsiz şablon ve genel yazı hazırla.
+
+# SeZaLab ekibi ve skill'ler
+
+- Ortak standart: `.claude/skills/sezalab-standart/SKILL.md`. Ortak bağlam:
+  `.agents/product-marketing.md`.
+- Diğer skill'ler dış kaynaktır, değiştirilmeden saklanır (`LICENSE` ve
+  `SOURCE.txt` yanlarında). Uyarlamayı skill'e değil standarda yaz.
+- Çok adımlı işte önce Melis planlar. Sahibine sunulacak ilan, tasarım ve gönderi
+  önce Baran'ın kontrolünden geçer. Baran'ın "Hazır" kararı sahibinin onayı değildir.
+- Bu skill'ler SeZaLab içindir; Academy ve Portier Leitung ajanlarına bağlı değildir.

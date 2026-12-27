@@ -1,0 +1,3 @@
+https://github.com/aicodedecode/awesome-muse-skills
+Commit: e0cdc9e92dbb2ffa835fa89f69c112077df68f4a
+License: MIT

@@ -1,0 +1,3 @@
+https://github.com/nexscope-ai/ecommerce-seo-geo-skills
+Commit: 48da79ddd25250910518a03037ec45717acaa540
+License: CC0-1.0
