@@ -27,3 +27,9 @@ hesaplarını, içeriklerini ve bilgilerini karıştırma.
 - Academy: çocuk adı, fotoğrafı ve veli iletişim bilgisi kullanma.
 - Portier Leitung: hasta bilgisi, çalışan adı, izin veya sağlık bilgisi ve kurum içi
   belge kullanma. Yalnızca isimsiz şablon ve genel yazı hazırla.
+
+# Raporlar
+
+Her ajanın raporu, araştırması, analizi ve planı makale biçiminde PDF olur: kapak,
+içindekiler, özet, giriş, bölümler, sonuç, kaynakça. PDF, Google Drive'da o katın
+klasörüne kaydedilir. Nasıl yapılacağı: `.claude/skills/rapor-pdf/SKILL.md`.
