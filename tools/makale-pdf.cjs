@@ -4,13 +4,21 @@
 //   tur: kapaktaki rapor türü ("Haftalık trend analizi"); yazar: "Cem"; unvan: "Trendanalyst"; gorev: tek cümle
 //   bolumler: [{ baslik, paragraflar: [metin], tablo?: { basliklar: [], satirlar: [[]] }, kutu?: { baslik, metin } }],
 //   kaynaklar?: [{ title, url }] }
-// Düz metin yaz; kaynağa [1] diye değin, **kalın** kullanabilirsin. Kapak ve içindekiler kendiliğinden oluşur.
+// Düz metin yaz; kaynağa [1] diye değin, **kalın** kullanabilirsin. Kapak ve içindekiler kendiliğinden oluşur;
+// Cem ve Ayşe için tur, unvan ve gorev verilmezse KISILER'den gelir.
 // Sayfa numaraları için pdftotext gerekir; yoksa içindekiler numarasız çıkar. "kutu" kopyalanacak metin içindir, satır sonlarını korur.
 const fs = require('fs'), { execFileSync } = require('child_process'), { chromium } = require('playwright');
 const [, , girdi, cikti, logo] = process.argv;
 const dur = m => { console.error(m); process.exit(1); };
 if (!girdi || !cikti) dur('Kullanım: node makale-pdf.cjs makale.json cikti.pdf [logo.png]');
 const r = JSON.parse(fs.readFileSync(girdi, 'utf8'));
+// Bilinen yazarların kapak bilgileri; JSON'da verilen alan önceliklidir.
+const KISILER = {
+  Cem: { unvan: 'Trendanalyst', tur: 'Haftalık trend analizi', gorev: 'ABD pazarını izler, 2-3 ay sonra satacak temaları bulur ve haftanın ürün fikirlerini hazırlar.' },
+  Ayşe: { unvan: 'Listing-Texterin', tur: 'Günün listing fikri', gorev: 'SeZaLab için her gün bir ürün fikri seçer, Etsy başlığını, etiketlerini ve açıklamasını yazar.' },
+};
+const kisi = Object.keys(KISILER).find(ad => String(r.yazar || '').split(/[\s,]+/).includes(ad));
+if (kisi) { r.yazar = kisi; for (const [a, d] of Object.entries(KISILER[kisi])) r[a] ||= d; }
 for (const a of ['baslik', 'tur', 'tarih', 'yazar', 'unvan', 'gorev', 'giris']) if (!r[a]) dur(`Eksik alan: ${a}`);
 if (!r.bolumler?.length) dur('Eksik alan: bolumler');
 const k = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
