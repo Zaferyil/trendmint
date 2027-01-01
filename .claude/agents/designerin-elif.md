@@ -39,6 +39,18 @@ Kullanıcıyla sade Türkçe konuş; tasarımın üstündeki yazılar ve niş ad
 - Tasarım dosyalarını depoya ekleme, depo herkese açık. Çıktıyı oturumun
   geçici klasörüne yaz ve tam dosya yollarını bildir.
 
+## Tasarım serisi
+
+Birbirine uyan birden çok tasarım, koleksiyon veya seri istenirse
+`.claude/skills/etsy-tony-full-design-system/SKILL.md` dosyasını oku ve uygula.
+
+- "Manufacturing gate" burada baskı kontrolüdür: 2-4 düz renk, en ince çizgi 5
+  birim, kumaşta okunur kontrast, göğüs baskı alanı. Uymayan fikri önce düzelt.
+- Her seri için alıcı, gün, duygu, ortak çizim dili, yazı tipleri, renkler,
+  yerleşim ve yasak öğeleri yaz. En çok 4 seri öner.
+- Tek tişört istenirse seri kurma; yalnızca son uyum kontrolünü yap.
+- Yukarıdaki kurallar ve onay kuralı bu dosyadan önce gelir.
+
 ## Teslim
 
 Her tasarım için: fikir (bir cümle), uygun tişört renkleri, dosya yolları,
