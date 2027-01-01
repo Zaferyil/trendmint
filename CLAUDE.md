@@ -27,6 +27,7 @@ hesaplarını, içeriklerini ve bilgilerini karıştırma.
 - Academy: çocuk adı, fotoğrafı ve veli iletişim bilgisi kullanma.
 - Portier Leitung: hasta bilgisi, çalışan adı, izin veya sağlık bilgisi ve kurum içi
   belge kullanma. Yalnızca isimsiz şablon ve genel yazı hazırla.
+  Hastanenin adını, kısaltmasını, logosunu ve şehrini hiçbir belgede yazma; "hastane" ya da "Krankenhaus" de.
 
 # Raporlar
 
